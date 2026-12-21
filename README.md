@@ -75,6 +75,7 @@ Developed an interactive dashboard featuring:
 •	Machine learning evaluation results
 
 How to Run the Project
+
 Step 1: Install Dependencies
 pip install pandas numpy matplotlib scikit-learn streamlit
  
