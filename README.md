@@ -1,4 +1,4 @@
-                          #HR Analytics & Employee Attrition Analysis Using Python
+                          HR Analytics & Employee Attrition Analysis Using Python
 Project Overview
 
 This project focuses on analyzing employee attrition, workforce trends, and recruitment performance using Python. It combines data analysis, machine learning, and an interactive Streamlit dashboard to provide HR insights.
