@@ -3,6 +3,8 @@ Project Overview
 
 This project focuses on analyzing employee attrition, workforce trends, and recruitment performance using Python. It combines data analysis, machine learning, and an interactive Streamlit dashboard to provide HR insights.
 
+<img width="1486" height="796" alt="Screenshot 2026-12-21 193327" src="https://github.com/user-attachments/assets/c93b1b57-c1b5-4e62-a066-2132bb709c41" />
+
 Technologies Used
 
 •	Python
